@@ -1,0 +1,48 @@
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, Journal of Computational Chemistry 31 (2010)  #
+# 455-461                                                       #
+#                                                               #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see http://vina.scripps.edu for more information.      #
+#################################################################
+
+WARNING: The search space volume > 27000 Angstrom^3 (See FAQ)
+Detected 32 CPUs
+WARNING: at low exhaustiveness, it may be impossible to utilize all CPUs
+Reading input ... done.
+Setting up the scoring function ... done.
+Analyzing the binding site ... done.
+Using random seed: 1848679368
+Performing search ... done.
+Refining results ... done.
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -10.3      0.000      0.000
+   2        -10.3      1.183      1.947
+   3        -10.0      1.456      2.126
+   4         -9.9      2.439      4.517
+   5         -9.8      5.326      9.833
+   6         -9.7      4.799      9.940
+   7         -9.7      5.051     10.358
+   8         -9.6      3.555     10.458
+   9         -9.6     10.696     17.990
+  10         -9.5      3.742      6.193
+  11         -9.5      6.871     11.618
+  12         -9.5      8.949     13.024
+  13         -9.5     12.024     16.652
+  14         -9.4      8.776     13.314
+  15         -9.3      7.535     12.238
+  16         -9.2     10.484     18.250
+  17         -9.1     10.683     18.290
+  18         -9.1      9.626     14.810
+  19         -9.1      5.684     10.526
+  20         -8.9      3.905     11.104
+Writing output ... done.

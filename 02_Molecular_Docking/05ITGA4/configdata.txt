@@ -1,0 +1,13 @@
+receptor = Protein gene receptor.pdbqt
+ligand=Small molecule ligands.pdbqt
+
+center_x =-1.067
+center_y =7.508
+center_z = 0.8
+
+size_x = 40
+size_y = 40
+size_z = 40
+
+energy_range = 5
+num_modes = 30
